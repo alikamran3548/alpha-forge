@@ -2,7 +2,7 @@ import {
   BookOpen, Target, LineChart, Briefcase, 
   AlertTriangle, ShieldCheck, Settings, Star,
   TrendingUp, Compass, Activity, Brain, 
-  Lightbulb, AlertCircle
+  Lightbulb, AlertCircle, GraduationCap
 } from "lucide-react";
 
 export const APP_CATEGORIES = [

@@ -7,6 +7,9 @@ import watchlistRouter from "./watchlist";
 import searchRouter from "./search";
 import dashboardRouter from "./dashboard";
 import tagsRouter from "./tags";
+import booksRouter from "./books";
+import resourcesRouter from "./resources";
+import roadmapRouter from "./roadmap";
 
 const router: IRouter = Router();
 
@@ -18,5 +21,8 @@ router.use(watchlistRouter);
 router.use(searchRouter);
 router.use(dashboardRouter);
 router.use(tagsRouter);
+router.use(booksRouter);
+router.use(resourcesRouter);
+router.use(roadmapRouter);
 
 export default router;
