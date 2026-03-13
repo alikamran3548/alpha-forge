@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, Save, Plus } from 'lucide-react';
 import { ALL_SECTIONS } from '@/lib/constants';
@@ -18,6 +18,15 @@ export function QuickAddDialog({ isOpen, onClose, defaultSectionSlug = 'investin
   const [content, setContent] = useState('');
   const [tagsInput, setTagsInput] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
+
+  useEffect(() => {
+    if (isOpen) {
+      setSectionSlug(defaultSectionSlug || 'investing-notes');
+      setTitle('');
+      setContent('');
+      setTagsInput('');
+    }
+  }, [isOpen, defaultSectionSlug]);
 
   const queryClient = useQueryClient();
   const createEntryMutation = useCreateEntry();
