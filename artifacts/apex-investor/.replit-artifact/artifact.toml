@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "APEX INVESTOR"
+version = "1.0.0"
+id = "artifacts/apex-investor"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+localPort = 20587
+name = "web"
+paths = ["/"]
+
+[services.development]
+run = "pnpm --filter @workspace/apex-investor run dev"
+
+[services.env]
+PORT = "20587"
+BASE_PATH = "/"
+
+[services.production]
+build = ["pnpm", "--filter", "@workspace/apex-investor", "run", "build"]
+publicDir = "artifacts/apex-investor/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
