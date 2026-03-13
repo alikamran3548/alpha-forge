@@ -45,6 +45,7 @@ export const APP_CATEGORIES = [
       { slug: "company-advantages", name: "Company Advantages" },
       { slug: "company-disadvantages", name: "Company Disadvantages" },
       { slug: "company-secret-activities", name: "Secret Activities" },
+      { slug: "sector-advantages", name: "Sector Advantages" },
       { slug: "sector-disadvantages", name: "Sector Disadvantages" },
       { slug: "recommendations", name: "Recommendations" },
       { slug: "quarterly-analysis", name: "Quarterly Analysis" }

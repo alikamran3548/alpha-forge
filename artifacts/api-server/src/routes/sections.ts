@@ -32,7 +32,8 @@ const DEFAULT_SECTIONS = [
   { name: "Company Advantages Analysis", slug: "company-advantages", category: "Stock-Specific", icon: "Award", description: "Competitive advantages and moat analysis", sortOrder: 21 },
   { name: "Company Disadvantages & Corrections", slug: "company-disadvantages", category: "Stock-Specific", icon: "AlertCircle", description: "Company weaknesses and what needs correcting", sortOrder: 22 },
   { name: "Company Secret Activities", slug: "company-secret-activities", category: "Stock-Specific", icon: "Lock", description: "Confidential activities and potential impacts", sortOrder: 23 },
-  { name: "Sector Disadvantages", slug: "sector-disadvantages", category: "Stock-Specific", icon: "TrendingDown", description: "Sector-level disadvantages and risks", sortOrder: 24 },
+  { name: "Sector Advantages", slug: "sector-advantages", category: "Stock-Specific", icon: "TrendingUp", description: "Sector-level tailwinds and structural advantages", sortOrder: 24 },
+  { name: "Sector Disadvantages", slug: "sector-disadvantages", category: "Stock-Specific", icon: "TrendingDown", description: "Sector-level disadvantages and risks", sortOrder: 25 },
   { name: "Recommendations by Others", slug: "recommendations", category: "Stock-Specific", icon: "UserCheck", description: "Recommendations from others with trust rating", sortOrder: 25 },
   { name: "Quarterly Analysis Journal", slug: "quarterly-analysis", category: "Stock-Specific", icon: "Calendar", description: "Quarterly earnings analysis and observations", sortOrder: 26 },
   // Category 4: Investing Styles
