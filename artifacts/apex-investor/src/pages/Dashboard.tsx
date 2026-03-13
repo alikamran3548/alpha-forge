@@ -38,50 +38,49 @@ export default function Dashboard() {
   return (
     <div className="space-y-8 pb-24">
       <header>
-        <h1 className="text-4xl font-display font-bold text-foreground">Welcome back, Apex.</h1>
-        <p className="text-muted-foreground mt-2 text-lg">Here's your investment command center.</p>
+        <h1 className="text-2xl sm:text-3xl lg:text-4xl font-display font-bold text-foreground">Welcome back, Apex.</h1>
+        <p className="text-muted-foreground mt-1 sm:mt-2 text-sm sm:text-base lg:text-lg">Here's your investment command center.</p>
       </header>
 
       {/* Metrics Row */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-        <div className="glass-panel p-6 rounded-2xl relative overflow-hidden group">
+      <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6">
+        <div className="glass-panel p-4 sm:p-6 rounded-2xl relative overflow-hidden group">
           <div className="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
             <Activity className="w-16 h-16 text-primary" />
           </div>
-          <p className="text-sm font-bold text-muted-foreground tracking-wider uppercase mb-2">Portfolio Value</p>
-          <h3 className="text-3xl font-display font-bold text-foreground">
+          <p className="text-[10px] sm:text-xs font-bold text-muted-foreground tracking-wider uppercase mb-1 sm:mb-2">Portfolio Value</p>
+          <h3 className="text-xl sm:text-2xl lg:text-3xl font-display font-bold text-foreground">
             {formatCurrency(portfolioSummary?.totalValue || 0)}
           </h3>
-          <p className="text-sm mt-2 flex items-center gap-1">
+          <p className="text-xs sm:text-sm mt-1 sm:mt-2 flex items-center gap-1 flex-wrap">
             <span className={((portfolioSummary?.totalUnrealisedPnl || 0) >= 0) ? "text-success" : "text-destructive"}>
-              {((portfolioSummary?.totalUnrealisedPnl || 0) >= 0) ? '+' : ''}{formatCurrency(portfolioSummary?.totalUnrealisedPnl)} 
-              ({formatPercent(portfolioSummary?.totalUnrealisedPnlPercent)})
+              {((portfolioSummary?.totalUnrealisedPnl || 0) >= 0) ? '+' : ''}{formatCurrency(portfolioSummary?.totalUnrealisedPnl)}
             </span>
             <span className="text-muted-foreground">all time</span>
           </p>
         </div>
 
-        <div className="glass-panel p-6 rounded-2xl relative overflow-hidden">
-          <p className="text-sm font-bold text-muted-foreground tracking-wider uppercase mb-2">Knowledge Entries</p>
-          <h3 className="text-3xl font-display font-bold text-foreground">{totalEntries}</h3>
-          <p className="text-sm mt-2 text-primary flex items-center gap-1">
-            <BookOpen className="w-4 h-4" /> Across 38 sections
+        <div className="glass-panel p-4 sm:p-6 rounded-2xl relative overflow-hidden">
+          <p className="text-[10px] sm:text-xs font-bold text-muted-foreground tracking-wider uppercase mb-1 sm:mb-2">Knowledge</p>
+          <h3 className="text-xl sm:text-2xl lg:text-3xl font-display font-bold text-foreground">{totalEntries}</h3>
+          <p className="text-xs sm:text-sm mt-1 sm:mt-2 text-primary flex items-center gap-1">
+            <BookOpen className="w-3 h-3 sm:w-4 sm:h-4" /> 38 sections
           </p>
         </div>
 
-        <div className="glass-panel p-6 rounded-2xl relative overflow-hidden">
-          <p className="text-sm font-bold text-muted-foreground tracking-wider uppercase mb-2">Holdings</p>
-          <h3 className="text-3xl font-display font-bold text-foreground">{portfolioSummary?.holdingCount || 0}</h3>
-          <p className="text-sm mt-2 text-muted-foreground flex items-center gap-1">
-            <Target className="w-4 h-4" /> Active investments
+        <div className="glass-panel p-4 sm:p-6 rounded-2xl relative overflow-hidden">
+          <p className="text-[10px] sm:text-xs font-bold text-muted-foreground tracking-wider uppercase mb-1 sm:mb-2">Holdings</p>
+          <h3 className="text-xl sm:text-2xl lg:text-3xl font-display font-bold text-foreground">{portfolioSummary?.holdingCount || 0}</h3>
+          <p className="text-xs sm:text-sm mt-1 sm:mt-2 text-muted-foreground flex items-center gap-1">
+            <Target className="w-3 h-3 sm:w-4 sm:h-4" /> Active
           </p>
         </div>
 
-        <div className="glass-panel p-6 rounded-2xl relative overflow-hidden">
-          <p className="text-sm font-bold text-muted-foreground tracking-wider uppercase mb-2">Best Performer</p>
-          <h3 className="text-3xl font-display font-bold text-success">{portfolioSummary?.bestPerformer || '-'}</h3>
-          <p className="text-sm mt-2 text-muted-foreground flex items-center gap-1">
-            <TrendingUp className="w-4 h-4" /> Leading the pack
+        <div className="glass-panel p-4 sm:p-6 rounded-2xl relative overflow-hidden">
+          <p className="text-[10px] sm:text-xs font-bold text-muted-foreground tracking-wider uppercase mb-1 sm:mb-2">Best Pick</p>
+          <h3 className="text-xl sm:text-2xl lg:text-3xl font-display font-bold text-success truncate">{portfolioSummary?.bestPerformer || '-'}</h3>
+          <p className="text-xs sm:text-sm mt-1 sm:mt-2 text-muted-foreground flex items-center gap-1">
+            <TrendingUp className="w-3 h-3 sm:w-4 sm:h-4" /> Leading
           </p>
         </div>
       </div>

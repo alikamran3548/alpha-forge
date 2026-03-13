@@ -50,21 +50,21 @@ export default function SectionPage() {
 
   return (
     <div className="space-y-8 pb-24">
-      <header className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-border/50 pb-6">
-        <div>
-          <p className="text-sm font-bold text-primary uppercase tracking-wider mb-2">{sectionInfo.category}</p>
-          <h1 className="text-4xl font-display font-bold text-foreground">{sectionInfo.name}</h1>
+      <header className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-border/50 pb-6">
+        <div className="min-w-0">
+          <p className="text-xs sm:text-sm font-bold text-primary uppercase tracking-wider mb-1 sm:mb-2">{sectionInfo.category}</p>
+          <h1 className="text-2xl sm:text-3xl lg:text-4xl font-display font-bold text-foreground truncate">{sectionInfo.name}</h1>
           {sectionInfo.description && (
-            <p className="mt-2 text-muted-foreground">{sectionInfo.description}</p>
+            <p className="mt-1 sm:mt-2 text-sm sm:text-base text-muted-foreground line-clamp-2">{sectionInfo.description}</p>
           )}
         </div>
-        <div className="flex gap-3">
-          <button className="flex items-center gap-2 px-4 py-2 rounded-xl border border-border bg-card hover:bg-muted transition-colors text-sm font-medium">
-            <Filter className="w-4 h-4" /> Filter
+        <div className="flex gap-2 sm:gap-3 flex-shrink-0">
+          <button className="flex items-center gap-2 px-3 sm:px-4 py-2 rounded-xl border border-border bg-card hover:bg-muted transition-colors text-sm font-medium">
+            <Filter className="w-4 h-4" /> <span className="hidden sm:inline">Filter</span>
           </button>
           <button
             onClick={() => setAddOpen(true)}
-            className="flex items-center gap-2 px-5 py-2 rounded-xl bg-primary text-primary-foreground hover:bg-primary/90 transition-colors text-sm font-bold shadow-md shadow-primary/20"
+            className="flex items-center gap-2 px-4 sm:px-5 py-2 rounded-xl bg-primary text-primary-foreground hover:bg-primary/90 transition-colors text-sm font-bold shadow-md shadow-primary/20"
           >
             <Plus className="w-4 h-4" /> Add Entry
           </button>
