@@ -86,6 +86,16 @@ export const APP_CATEGORIES = [
     sections: [
       { slug: "custom-sections", name: "Custom Niche Sections" }
     ]
+  },
+  {
+    name: "Learning & Planning",
+    icon: GraduationCap,
+    sections: [
+      { slug: "books", name: "Books Library", customRoute: "/books" },
+      { slug: "resources", name: "Courses & Resources", customRoute: "/resources" },
+      { slug: "roadmap", name: "Roadmap", customRoute: "/roadmap" },
+      { slug: "investor-wisdom", name: "Investor Wisdom", customRoute: "/investors" },
+    ]
   }
 ];
 

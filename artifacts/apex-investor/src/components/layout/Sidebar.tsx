@@ -18,7 +18,8 @@ export function Sidebar({ onClose }: SidebarProps) {
     "Investing Styles": false,
     "Worst Cases": false,
     "Personal System": true,
-    "Custom Sections": false
+    "Custom Sections": false,
+    "Learning & Planning": true,
   });
 
   const toggleCat = (name: string) => {

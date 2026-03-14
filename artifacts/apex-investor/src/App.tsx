@@ -13,6 +13,7 @@ import SearchPage from "@/pages/SearchPage";
 import BooksPage from "@/pages/BooksPage";
 import ResourcesPage from "@/pages/ResourcesPage";
 import RoadmapPage from "@/pages/RoadmapPage";
+import InvestorsPage from "@/pages/InvestorsPage";
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -34,6 +35,7 @@ function Router() {
         <Route path="/books" component={BooksPage} />
         <Route path="/resources" component={ResourcesPage} />
         <Route path="/roadmap" component={RoadmapPage} />
+        <Route path="/investors" component={InvestorsPage} />
         <Route path="/sections/:slug" component={SectionPage} />
         <Route component={NotFound} />
       </Switch>

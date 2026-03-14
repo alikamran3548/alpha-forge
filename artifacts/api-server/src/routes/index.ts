@@ -10,6 +10,7 @@ import tagsRouter from "./tags";
 import booksRouter from "./books";
 import resourcesRouter from "./resources";
 import roadmapRouter from "./roadmap";
+import investorsRouter from "./investors";
 
 const router: IRouter = Router();
 
@@ -24,5 +25,6 @@ router.use(tagsRouter);
 router.use(booksRouter);
 router.use(resourcesRouter);
 router.use(roadmapRouter);
+router.use(investorsRouter);
 
 export default router;
