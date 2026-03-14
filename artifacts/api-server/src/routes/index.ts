@@ -11,6 +11,7 @@ import booksRouter from "./books";
 import resourcesRouter from "./resources";
 import roadmapRouter from "./roadmap";
 import investorsRouter from "./investors";
+import dataRouter from "./data";
 
 const router: IRouter = Router();
 
@@ -26,5 +27,6 @@ router.use(booksRouter);
 router.use(resourcesRouter);
 router.use(roadmapRouter);
 router.use(investorsRouter);
+router.use(dataRouter);
 
 export default router;

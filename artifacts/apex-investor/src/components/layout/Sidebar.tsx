@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link, useLocation } from 'wouter';
 import { APP_CATEGORIES } from '@/lib/constants';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ChevronDown, ChevronRight, LayoutDashboard, Search, X } from 'lucide-react';
+import { ChevronDown, ChevronRight, LayoutDashboard, Search, X, Settings } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
 interface SidebarProps {
@@ -68,6 +68,13 @@ export function Sidebar({ onClose }: SidebarProps) {
           )}>
             <Search className="w-5 h-5" />
             Global Search
+          </Link>
+          <Link href="/settings" onClick={handleNavClick} className={cn(
+            "flex items-center gap-3 px-3 py-2.5 rounded-xl font-medium transition-all duration-200",
+            location.startsWith("/settings") ? "bg-primary/10 text-primary" : "text-muted-foreground hover:bg-muted hover:text-foreground"
+          )}>
+            <Settings className="w-5 h-5" />
+            Settings
           </Link>
         </div>
 

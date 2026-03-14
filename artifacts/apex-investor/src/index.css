@@ -34,45 +34,149 @@
   --radius-2xl: calc(var(--radius) + 8px);
 }
 
-:root {
-  /* Forced Dark Mode - Premium Navy & Charcoal with Gold Accents */
+/* ── Theme: Navy & Gold (default) ─────────────────────────────── */
+:root,
+[data-theme="navy-gold"] {
   --background: 222 47% 6%;
   --foreground: 210 40% 98%;
-
   --card: 222 47% 9%;
   --card-foreground: 210 40% 98%;
-
   --popover: 222 47% 9%;
   --popover-foreground: 210 40% 98%;
-
-  /* Premium Gold/Amber */
   --primary: 43 74% 49%;
   --primary-foreground: 222 47% 11%;
-
   --secondary: 217 33% 17%;
   --secondary-foreground: 210 40% 98%;
-
   --muted: 217 33% 15%;
   --muted-foreground: 215 20% 65%;
-
-  /* Lighter Gold/Amber for accents */
   --accent: 38 92% 50%;
   --accent-foreground: 210 40% 98%;
-
-  /* Soft Red for losses/destructive */
   --destructive: 0 84% 60%;
   --destructive-foreground: 210 40% 98%;
-
-  /* Success Green for profits */
   --success: 142 71% 45%;
   --success-foreground: 210 40% 98%;
-
   --border: 217 33% 17%;
   --input: 217 33% 17%;
   --ring: 43 74% 49%;
-
   --radius: 0.75rem;
+  --body-gradient-a: rgba(43, 61, 100, 0.15);
+  --body-gradient-b: rgba(212, 175, 55, 0.05);
+  color-scheme: dark;
+}
 
+/* ── Theme: Midnight ───────────────────────────────────────────── */
+[data-theme="midnight"] {
+  --background: 240 20% 3%;
+  --foreground: 196 100% 97%;
+  --card: 240 18% 6%;
+  --card-foreground: 196 100% 97%;
+  --popover: 240 18% 6%;
+  --popover-foreground: 196 100% 97%;
+  --primary: 188 94% 43%;
+  --primary-foreground: 240 20% 5%;
+  --secondary: 240 15% 14%;
+  --secondary-foreground: 196 100% 97%;
+  --muted: 240 15% 12%;
+  --muted-foreground: 240 10% 60%;
+  --accent: 200 90% 55%;
+  --accent-foreground: 240 20% 5%;
+  --destructive: 0 80% 60%;
+  --destructive-foreground: 196 100% 97%;
+  --success: 142 68% 42%;
+  --success-foreground: 196 100% 97%;
+  --border: 240 15% 13%;
+  --input: 240 15% 13%;
+  --ring: 188 94% 43%;
+  --radius: 0.75rem;
+  --body-gradient-a: rgba(6, 182, 212, 0.06);
+  --body-gradient-b: rgba(6, 182, 212, 0.03);
+  color-scheme: dark;
+}
+
+/* ── Theme: Forest ─────────────────────────────────────────────── */
+[data-theme="forest"] {
+  --background: 150 30% 4%;
+  --foreground: 150 20% 96%;
+  --card: 150 28% 7%;
+  --card-foreground: 150 20% 96%;
+  --popover: 150 28% 7%;
+  --popover-foreground: 150 20% 96%;
+  --primary: 158 64% 42%;
+  --primary-foreground: 150 30% 5%;
+  --secondary: 150 20% 14%;
+  --secondary-foreground: 150 20% 96%;
+  --muted: 150 20% 12%;
+  --muted-foreground: 150 12% 58%;
+  --accent: 142 72% 50%;
+  --accent-foreground: 150 30% 5%;
+  --destructive: 0 80% 58%;
+  --destructive-foreground: 150 20% 96%;
+  --success: 142 68% 42%;
+  --success-foreground: 150 20% 96%;
+  --border: 150 20% 13%;
+  --input: 150 20% 13%;
+  --ring: 158 64% 42%;
+  --radius: 0.75rem;
+  --body-gradient-a: rgba(16, 185, 129, 0.07);
+  --body-gradient-b: rgba(16, 185, 129, 0.03);
+  color-scheme: dark;
+}
+
+/* ── Theme: Steel Blue ─────────────────────────────────────────── */
+[data-theme="steel"] {
+  --background: 228 35% 5%;
+  --foreground: 220 40% 97%;
+  --card: 228 32% 8%;
+  --card-foreground: 220 40% 97%;
+  --popover: 228 32% 8%;
+  --popover-foreground: 220 40% 97%;
+  --primary: 239 84% 67%;
+  --primary-foreground: 228 35% 6%;
+  --secondary: 228 24% 16%;
+  --secondary-foreground: 220 40% 97%;
+  --muted: 228 24% 14%;
+  --muted-foreground: 220 15% 62%;
+  --accent: 245 75% 72%;
+  --accent-foreground: 228 35% 6%;
+  --destructive: 0 80% 60%;
+  --destructive-foreground: 220 40% 97%;
+  --success: 142 68% 42%;
+  --success-foreground: 220 40% 97%;
+  --border: 228 24% 15%;
+  --input: 228 24% 15%;
+  --ring: 239 84% 67%;
+  --radius: 0.75rem;
+  --body-gradient-a: rgba(99, 102, 241, 0.08);
+  --body-gradient-b: rgba(99, 102, 241, 0.04);
+  color-scheme: dark;
+}
+
+/* ── Theme: Burgundy ───────────────────────────────────────────── */
+[data-theme="burgundy"] {
+  --background: 350 25% 4%;
+  --foreground: 350 15% 96%;
+  --card: 350 22% 7%;
+  --card-foreground: 350 15% 96%;
+  --popover: 350 22% 7%;
+  --popover-foreground: 350 15% 96%;
+  --primary: 347 77% 50%;
+  --primary-foreground: 350 25% 5%;
+  --secondary: 350 18% 15%;
+  --secondary-foreground: 350 15% 96%;
+  --muted: 350 18% 13%;
+  --muted-foreground: 350 10% 60%;
+  --accent: 340 82% 58%;
+  --accent-foreground: 350 25% 5%;
+  --destructive: 0 85% 60%;
+  --destructive-foreground: 350 15% 96%;
+  --success: 142 68% 42%;
+  --success-foreground: 350 15% 96%;
+  --border: 350 18% 14%;
+  --input: 350 18% 14%;
+  --ring: 347 77% 50%;
+  --radius: 0.75rem;
+  --body-gradient-a: rgba(225, 29, 72, 0.07);
+  --body-gradient-b: rgba(225, 29, 72, 0.03);
   color-scheme: dark;
 }
 
@@ -84,8 +188,8 @@
   body {
     @apply font-sans antialiased bg-background text-foreground;
     background-image: 
-      radial-gradient(circle at 15% 50%, rgba(43, 61, 100, 0.15) 0%, transparent 50%),
-      radial-gradient(circle at 85% 30%, rgba(212, 175, 55, 0.05) 0%, transparent 50%);
+      radial-gradient(circle at 15% 50%, var(--body-gradient-a, rgba(43,61,100,0.15)) 0%, transparent 50%),
+      radial-gradient(circle at 85% 30%, var(--body-gradient-b, rgba(212,175,55,0.05)) 0%, transparent 50%);
     background-attachment: fixed;
   }
 
