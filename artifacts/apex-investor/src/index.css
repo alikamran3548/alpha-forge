@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap');
 @import "tailwindcss";
 @import "tw-animate-css";
 @plugin "@tailwindcss/typography";
@@ -238,7 +238,223 @@
   @apply bg-muted-foreground/50;
 }
 
-/* Glass panel utility */
+/* ── S-Tier Theme: Rose Gold ───────────────────────────────────── */
+[data-theme="rose-gold"] {
+  --background: 345 22% 5%;
+  --foreground: 345 15% 96%;
+  --card: 345 20% 8%;
+  --card-foreground: 345 15% 96%;
+  --popover: 345 20% 8%;
+  --popover-foreground: 345 15% 96%;
+  --primary: 348 52% 66%;
+  --primary-foreground: 345 22% 6%;
+  --secondary: 345 16% 16%;
+  --secondary-foreground: 345 15% 96%;
+  --muted: 345 16% 13%;
+  --muted-foreground: 345 10% 60%;
+  --accent: 355 60% 72%;
+  --accent-foreground: 345 22% 6%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 345 15% 96%;
+  --success: 142 68% 42%;
+  --success-foreground: 345 15% 96%;
+  --border: 345 16% 15%;
+  --input: 345 16% 15%;
+  --ring: 348 52% 66%;
+  --radius: 0.75rem;
+  --body-gradient-a: rgba(212, 136, 154, 0.06);
+  --body-gradient-b: rgba(180, 100, 120, 0.03);
+  color-scheme: dark;
+}
+
+/* ── S-Tier Theme: Obsidian ────────────────────────────────────── */
+[data-theme="obsidian"] {
+  --background: 220 10% 4%;
+  --foreground: 220 15% 96%;
+  --card: 220 10% 7%;
+  --card-foreground: 220 15% 96%;
+  --popover: 220 10% 7%;
+  --popover-foreground: 220 15% 96%;
+  --primary: 215 18% 80%;
+  --primary-foreground: 220 10% 5%;
+  --secondary: 220 8% 14%;
+  --secondary-foreground: 220 15% 96%;
+  --muted: 220 8% 12%;
+  --muted-foreground: 220 10% 55%;
+  --accent: 220 20% 88%;
+  --accent-foreground: 220 10% 5%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 220 15% 96%;
+  --success: 142 68% 42%;
+  --success-foreground: 220 15% 96%;
+  --border: 220 8% 13%;
+  --input: 220 8% 13%;
+  --ring: 215 18% 80%;
+  --radius: 0.75rem;
+  --body-gradient-a: rgba(200, 208, 218, 0.04);
+  --body-gradient-b: rgba(200, 208, 218, 0.02);
+  color-scheme: dark;
+}
+
+/* ── S-Tier Theme: Amber ───────────────────────────────────────── */
+[data-theme="amber"] {
+  --background: 25 22% 4%;
+  --foreground: 35 30% 95%;
+  --card: 25 20% 7%;
+  --card-foreground: 35 30% 95%;
+  --popover: 25 20% 7%;
+  --popover-foreground: 35 30% 95%;
+  --primary: 38 95% 52%;
+  --primary-foreground: 25 22% 5%;
+  --secondary: 25 15% 15%;
+  --secondary-foreground: 35 30% 95%;
+  --muted: 25 15% 13%;
+  --muted-foreground: 30 12% 58%;
+  --accent: 32 100% 60%;
+  --accent-foreground: 25 22% 5%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 35 30% 95%;
+  --success: 142 68% 42%;
+  --success-foreground: 35 30% 95%;
+  --border: 25 15% 14%;
+  --input: 25 15% 14%;
+  --ring: 38 95% 52%;
+  --radius: 0.75rem;
+  --body-gradient-a: rgba(245, 158, 11, 0.08);
+  --body-gradient-b: rgba(220, 120, 20, 0.04);
+  color-scheme: dark;
+}
+
+/* ── S-Tier Theme: Deep Ocean ──────────────────────────────────── */
+[data-theme="ocean"] {
+  --background: 210 45% 4%;
+  --foreground: 195 40% 96%;
+  --card: 210 42% 7%;
+  --card-foreground: 195 40% 96%;
+  --popover: 210 42% 7%;
+  --popover-foreground: 195 40% 96%;
+  --primary: 192 90% 48%;
+  --primary-foreground: 210 45% 5%;
+  --secondary: 210 30% 15%;
+  --secondary-foreground: 195 40% 96%;
+  --muted: 210 30% 13%;
+  --muted-foreground: 210 15% 58%;
+  --accent: 186 85% 58%;
+  --accent-foreground: 210 45% 5%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 195 40% 96%;
+  --success: 142 68% 42%;
+  --success-foreground: 195 40% 96%;
+  --border: 210 30% 14%;
+  --input: 210 30% 14%;
+  --ring: 192 90% 48%;
+  --radius: 0.75rem;
+  --body-gradient-a: rgba(34, 211, 238, 0.07);
+  --body-gradient-b: rgba(6, 182, 212, 0.03);
+  color-scheme: dark;
+}
+
+/* ── S-Tier Theme: Violet ──────────────────────────────────────── */
+[data-theme="violet"] {
+  --background: 270 28% 4%;
+  --foreground: 270 20% 96%;
+  --card: 270 25% 7%;
+  --card-foreground: 270 20% 96%;
+  --popover: 270 25% 7%;
+  --popover-foreground: 270 20% 96%;
+  --primary: 270 75% 65%;
+  --primary-foreground: 270 28% 5%;
+  --secondary: 270 18% 16%;
+  --secondary-foreground: 270 20% 96%;
+  --muted: 270 18% 13%;
+  --muted-foreground: 270 10% 58%;
+  --accent: 280 80% 72%;
+  --accent-foreground: 270 28% 5%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 270 20% 96%;
+  --success: 142 68% 42%;
+  --success-foreground: 270 20% 96%;
+  --border: 270 18% 14%;
+  --input: 270 18% 14%;
+  --ring: 270 75% 65%;
+  --radius: 0.75rem;
+  --body-gradient-a: rgba(168, 85, 247, 0.08);
+  --body-gradient-b: rgba(139, 60, 220, 0.04);
+  color-scheme: dark;
+}
+
+/* ────────────────────────────────────────────────────────────────
+   S-TIER UI OPTIONS
+   ──────────────────────────────────────────────────────────────── */
+
+/* Glass panel utility (default = glass) */
 .glass-panel {
   @apply bg-card/60 backdrop-blur-xl border border-white/5 shadow-2xl shadow-black/40;
+}
+
+/* Card Style: Solid */
+[data-card-style="solid"] .glass-panel {
+  background: hsl(var(--card));
+  backdrop-filter: none;
+  border-color: hsl(var(--border));
+  box-shadow: 0 2px 12px rgba(0,0,0,0.4);
+}
+
+/* Card Style: Minimal */
+[data-card-style="minimal"] .glass-panel {
+  background: transparent;
+  backdrop-filter: none;
+  border-color: hsl(var(--border) / 0.3);
+  box-shadow: none;
+}
+
+/* Card Style: Terminal */
+[data-card-style="terminal"] .glass-panel {
+  background: hsl(var(--card));
+  backdrop-filter: none;
+  border: 1px solid hsl(var(--primary) / 0.45);
+  box-shadow: 0 0 0 1px hsl(var(--primary) / 0.08), inset 0 0 40px rgba(0,0,0,0.4), 0 0 20px hsl(var(--primary) / 0.05);
+}
+[data-card-style="terminal"] {
+  --font-sans: 'JetBrains Mono', 'Fira Code', monospace;
+  --font-display: 'JetBrains Mono', 'Fira Code', monospace;
+}
+[data-card-style="terminal"] body {
+  background-image:
+    repeating-linear-gradient(0deg, transparent, transparent 2px, hsl(var(--primary) / 0.012) 2px, hsl(var(--primary) / 0.012) 4px),
+    radial-gradient(circle at 15% 50%, var(--body-gradient-a, rgba(43,61,100,0.15)) 0%, transparent 50%),
+    radial-gradient(circle at 85% 30%, var(--body-gradient-b, rgba(212,175,55,0.05)) 0%, transparent 50%);
+}
+
+/* Glow Effects */
+[data-glow="on"] .glass-panel {
+  box-shadow: 0 0 0 1px hsl(var(--primary) / 0.08), 0 0 30px hsl(var(--primary) / 0.06), 0 8px 32px rgba(0,0,0,0.5);
+}
+[data-glow="on"][data-card-style="terminal"] .glass-panel {
+  box-shadow: 0 0 0 1px hsl(var(--primary) / 0.5), 0 0 20px hsl(var(--primary) / 0.15), inset 0 0 40px rgba(0,0,0,0.4);
+}
+[data-glow="on"] .text-primary {
+  filter: drop-shadow(0 0 6px hsl(var(--primary) / 0.5));
+}
+
+/* Font: Serif */
+[data-font="serif"] {
+  --font-sans: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+}
+
+/* Font: Mono */
+[data-font="mono"] {
+  --font-sans: 'JetBrains Mono', 'Fira Code', 'Courier New', monospace;
+  --font-display: 'JetBrains Mono', 'Fira Code', 'Courier New', monospace;
+}
+
+/* Border Radius: Sharp */
+[data-radius="sharp"] {
+  --radius: 0.2rem;
+}
+
+/* Border Radius: Pill */
+[data-radius="pill"] {
+  --radius: 1.75rem;
 }
